@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="assets/seira-3d.png" alt="Seira: a white 3D robot head with silver hair panels, a black visor screen, glowing red eyes, and a small smile" width="200">
+<img src="https://raw.githubusercontent.com/seira-bot/.github/main/profile/assets/seira-3d.png" alt="Seira: a white 3D robot head with silver hair panels, a black visor screen, glowing red eyes, and a small smile" width="200">
 
 <br>
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/seira-wordmark-reversed.svg">
-  <img src="assets/seira-wordmark.svg" alt="seira.bot" width="210">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/seira-bot/.github/main/profile/assets/seira-wordmark-reversed.svg">
+  <img src="https://raw.githubusercontent.com/seira-bot/.github/main/profile/assets/seira-wordmark.svg" alt="seira.bot" width="210">
 </picture>
 
 <h3>Your own team of AI agents in one chat app.</h3>
